@@ -1,0 +1,6 @@
+{
+  "name": "Blogify",
+  "description": "Blogify — Share Your Stories, Inspire the World. A full-stack editorial blogging platform with authentication, rich writing tools, categories, search, comments, and dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
